@@ -14,5 +14,5 @@
 "github updated again, future updates possibly delayed"<br>
 *- anc @ 11/23/26*
 
-**ignore**
+**ignore**<br>
 add vertx.html then release, ensure version tag is correct in all places
